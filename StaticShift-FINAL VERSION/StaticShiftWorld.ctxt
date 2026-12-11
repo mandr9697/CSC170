@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=StaticShiftWorld
+comment1.params=
+comment1.target=StaticShiftWorld()
+comment2.params=
+comment2.target=void\ prepare()
+comment3.params=
+comment3.target=void\ addScore()
+comment4.params=
+comment4.target=void\ loseLife()
+comment5.params=
+comment5.target=boolean\ isGameOver()
+comment6.params=
+comment6.target=void\ updateDisplay()
+numComments=7
